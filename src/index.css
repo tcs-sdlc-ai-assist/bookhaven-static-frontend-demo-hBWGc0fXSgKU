@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles for design-system */
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: theme('colors.background.DEFAULT');
+    color: theme('colors.text.DEFAULT');
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+}
